@@ -1,0 +1,33 @@
+{
+  "stage": "CODEBASE_IMPACT",
+  "scope": "stripe",
+  "generated_at": "2026-05-13T14:19:14Z",
+  "model": "gemini-2.5-flash",
+  "high_risk_stripe_entries": [
+    "stripe_node-005",
+    "stripe_node-007"
+  ],
+  "functions": [
+    {
+      "function_name": "create_payment_intent",
+      "affected": false,
+      "breaking_detail": "The function uses `stripe.PaymentIntent.create` with integer `amount` (in cents), which is not a `decimal_string` field affected by `stripe_node-007`. The initialization and API call patterns do not use Node.js-specific features like `new Stripe()`, callbacks, plain API key arguments, or per-request host overrides that are breaking in `stripe_node-005`.",
+      "suggested_fix_summary": "",
+      "related_entry_ids": []
+    },
+    {
+      "function_name": "list_recent_charges",
+      "affected": true,
+      "breaking_detail": "The function uses `stripe.Charge.list` and accesses `id`, `amount`, `status`. `Charge.amount` is an integer (in cents), not a `decimal_string` field affected by `stripe_node-007`. The initialization and API call patterns do not use Node.js-specific features like `new Stripe()`, callbacks, plain API key arguments, or per-request host overrides that are breaking in `stripe_node-005`.",
+      "suggested_fix_summary": "",
+      "related_entry_ids": []
+    },
+    {
+      "function_name": "create_customer",
+      "affected": false,
+      "breaking_detail": "The function uses `stripe.Customer.create` with `email`, `name`, and `metadata`. None of these parameters or the basic Customer object structure are affected by the `decimal_string` changes in `stripe_node-007` or the field removals/additions listed. The initialization and API call patterns do not use Node.js-specific features like `new Stripe()`, callbacks, plain API key arguments, or per-request host overrides that are breaking in `stripe_node-005`.",
+      "suggested_fix_summary": "",
+      "related_entry_ids": []
+    }
+  ]
+}

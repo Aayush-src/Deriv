@@ -1,0 +1,2 @@
+{"stage": "STAGE2_STRIPE_IMPACT", "timestamp": "2026-05-13T14:11:53Z", "model": "gemini-2.5-flash", "ok": true, "duration_ms": 12396, "prompt_sha256": "3c1ac627d9e22d36d5a1e3f2820e4591f43b958e49fbe662018f2ab0d793122e", "prompt_chars": 18163, "response_chars": 1758, "high_risk_count": 2}
+{"stage": "STAGE2_STRIPE_IMPACT", "timestamp": "2026-05-13T14:19:14Z", "model": "gemini-2.5-flash", "ok": true, "duration_ms": 15523, "prompt_sha256": "3c1ac627d9e22d36d5a1e3f2820e4591f43b958e49fbe662018f2ab0d793122e", "prompt_chars": 18163, "response_chars": 1749, "high_risk_count": 2}

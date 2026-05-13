@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-05-13T14:27:18Z",
+  "source_markdown": "D:/Deriv/migration_guides.md",
+  "all_syntax_valid": true,
+  "syntax_valid": true,
+  "any_ready_to_apply": true,
+  "migrations": [
+    {
+      "function_name": "list_recent_charges",
+      "after_code": "def list_recent_charges(customer_id, limit=10):\n    charges = stripe.Charge.list(customer=customer_id, limit=limit)\n    return [{\"id\": c.id, \"amount\": c.amount, \"status\": c.status} for c in charges.data]",
+      "ast_valid": true,
+      "compile_valid": true,
+      "error": null,
+      "name_mismatch": null,
+      "ready_to_apply": true,
+      "before_code": "def list_recent_charges(customer_id, limit=10):\n    charges = stripe.Charge.list(customer=customer_id, limit=limit)\n    return [{\"id\": c.id, \"amount\": c.amount, \"status\": c.status} for c in charges.data]",
+      "before_matches_codebase_snippet": true
+    }
+  ]
+}

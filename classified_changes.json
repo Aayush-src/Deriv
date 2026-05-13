@@ -1,0 +1,265 @@
+{
+  "stage": "CHANGELOGS_CLASSIFIED",
+  "generated_at": "2026-05-13T14:08:34Z",
+  "default_model": "gemini-2.5-flash",
+  "sources": [
+    {
+      "source_id": "stripe_node",
+      "source": "Stripe Node.js SDK",
+      "stage": "CHANGELOGS_CLASSIFIED",
+      "model": "gemini-2.5-flash",
+      "classifications": [
+        {
+          "entry_id": "stripe_node-001",
+          "change_type": "bugfix",
+          "breaking_risk": "none",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": false,
+          "rationale": "The entry primarily fixes a regression where \"file uploads failing with `StripeInvalidRequestError` on the `/v1/files` endpoint since v22\". It also adds `Stripe.Decimal` as a usable type, which is an enhancement. The bug fix is the more impactful change."
+        },
+        {
+          "entry_id": "stripe_node-002",
+          "change_type": "enhancement",
+          "breaking_risk": "low",
+          "affects_auth": false,
+          "affects_billing": true,
+          "affects_data_model": true,
+          "rationale": "This release primarily adds support for numerous new features, capabilities, payment methods (e.g., `sunbit`, `phantom_cash`, `usdt`), and enum values across various Stripe objects like `Account`, `BalanceTransaction`, `Charge`, `PaymentIntent`, and `Invoice`. While some enum additions are marked with '⚠️', they are generally backward-compatible enhancements, expanding the available options rather than removing existing ones or changing fundamental behavior."
+        },
+        {
+          "entry_id": "stripe_node-003",
+          "change_type": "bugfix",
+          "breaking_risk": "none",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": false,
+          "rationale": "The entry includes a fix for \"named export for Bun\" and makes \"tolerance, receivedAt, timestamp are now optional in Webhook.ts\", which are bug fixes or type corrections. It also adds `parseEventNotificationAsync` and an `emitEventBodies` config option, which are enhancements."
+        },
+        {
+          "entry_id": "stripe_node-004",
+          "change_type": "bugfix",
+          "breaking_risk": "none",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": false,
+          "rationale": "This release primarily contains bug fixes and type improvements, such as \"Add constructor based initialization for CJS based TypeScript imports\" which \"Resolves: [2660]\", \"Fixed nested service param exports\", and \"Added `string[]` to `WebhookHeader` type for compatibility with express\". It also adds \"type safety to Stripe constructor config\" with \"no runtime change\"."
+        },
+        {
+          "entry_id": "stripe_node-005",
+          "change_type": "breaking",
+          "breaking_risk": "critical",
+          "affects_auth": true,
+          "affects_billing": false,
+          "affects_data_model": false,
+          "rationale": "This is a major version release explicitly stating \"The breaking changes in this release are prefixed with ⚠️ below\" and providing a \"detailed migration guide\". Key breaking changes include requiring `new Stripe()` for client initialization, removing support for callbacks in API methods, removing support for passing a plain API key as a function argument, and removing per-request host overrides."
+        },
+        {
+          "entry_id": "stripe_node-006",
+          "change_type": "bugfix",
+          "breaking_risk": "none",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": false,
+          "rationale": "This entry is a bugfix, explicitly stating \"Fix export for Stripe.Decimal in CJS and ESM\" and \"Resolves [#2625]\"."
+        },
+        {
+          "entry_id": "stripe_node-007",
+          "change_type": "breaking",
+          "breaking_risk": "critical",
+          "affects_auth": false,
+          "affects_billing": true,
+          "affects_data_model": true,
+          "rationale": "This is a major version release explicitly stating \"contains breaking changes (prefixed with ⚠️ below)\" and providing a \"detailed migration guide\". Critical breaking changes include changing \"All `decimal_string` fields\" from `string` to `Stripe.Decimal`, dropping support for Node 16, and removing fields like `risk_level` and `insights` from various objects."
+        },
+        {
+          "entry_id": "stripe_node-008",
+          "change_type": "enhancement",
+          "breaking_risk": "none",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": false,
+          "rationale": "This entry adds new functionality by including \"Stripe-Request-Trigger header\" and \"agent information to UserAgent\", which are both enhancements."
+        },
+        {
+          "entry_id": "stripe_node-009",
+          "change_type": "enhancement",
+          "breaking_risk": "low",
+          "affects_auth": false,
+          "affects_billing": true,
+          "affects_data_model": true,
+          "rationale": "This release primarily introduces numerous enhancements, including \"Add support for new resources `Reserve.Hold`, `Reserve.Plan`, and `Reserve.Release`\" and many new fields and enum values across various Stripe objects. There are minor breaking changes such as changing the type of `PaymentAttemptRecord.payment_method_details.boleto.tax_id` from `string` to `string | null` and removing support for the \"unused `card_issuer_decline`\" field."
+        }
+      ]
+    },
+    {
+      "source_id": "openai_python",
+      "source": "OpenAI Python SDK",
+      "stage": "CHANGELOGS_CLASSIFIED",
+      "model": "gemini-2.5-flash",
+      "classifications": [
+        {
+          "entry_id": "openai_python-001",
+          "change_type": "enhancement",
+          "breaking_risk": "none",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": false,
+          "rationale": "The entry lists \"Features\" such as \"manual updates\" and \"realtime 2\" for the API, indicating new capabilities or improvements without suggesting any breaking changes."
+        },
+        {
+          "entry_id": "openai_python-002",
+          "change_type": "bugfix",
+          "breaking_risk": "none",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": false,
+          "rationale": "This entry is categorized as a \"Bug Fix\" for an \"imagegen `size` enum regression,\" which corrects an issue in the API without introducing new breaking behavior."
+        },
+        {
+          "entry_id": "openai_python-003",
+          "change_type": "breaking",
+          "breaking_risk": "high",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": false,
+          "rationale": "The entry includes \"remove legacy python cli\" and \"rename legacy python cli entrypoint\" under \"Chores,\" which constitutes a breaking change for users relying on the old CLI. This is a high breaking risk."
+        },
+        {
+          "entry_id": "openai_python-004",
+          "change_type": "enhancement",
+          "breaking_risk": "low",
+          "affects_auth": true,
+          "affects_billing": false,
+          "affects_data_model": true,
+          "rationale": "This entry introduces significant \"Features\" like \"add support for Admin API Keys per endpoint\" and \"add external_key_id to projects, email/metadata params to users, update types.\" It also includes numerous \"Bug Fixes\" related to authentication and type corrections for timestamps, indicating changes to both authentication mechanisms and the data model."
+        },
+        {
+          "entry_id": "openai_python-005",
+          "change_type": "enhancement",
+          "breaking_risk": "none",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": false,
+          "rationale": "This entry primarily features an \"api update\" and a \"Bug Fix\" to \"correct prompt_cache_retention enum value from in-memory to in_memory.\" These changes are additive or corrective, indicating an enhancement without breaking existing functionality."
+        },
+        {
+          "entry_id": "openai_python-006",
+          "change_type": "enhancement",
+          "breaking_risk": "none",
+          "affects_auth": true,
+          "affects_billing": false,
+          "affects_data_model": false,
+          "rationale": "This entry introduces several \"Features,\" including \"add OAuthErrorCode type\" and new websocket client capabilities, which are enhancements. The OAuthErrorCode type directly affects authentication."
+        },
+        {
+          "entry_id": "openai_python-007",
+          "change_type": "enhancement",
+          "breaking_risk": "low",
+          "affects_auth": true,
+          "affects_billing": false,
+          "affects_data_model": true,
+          "rationale": "This entry introduces \"Features\" such as \"add support for short-lived tokens,\" which affects authentication, and \"add phase field to conversations message,\" which modifies the data model. A bug fix also \"remove web_search_call.results from ResponseIncludable,\" which could be a minor breaking change if users relied on it."
+        },
+        {
+          "entry_id": "openai_python-008",
+          "change_type": "breaking",
+          "breaking_risk": "high",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": true,
+          "rationale": "This entry includes a \"Bug Fix\" that \"make type required in ResponseInputMessageItem,\" which is a breaking change for any existing code that did not provide this field. This directly affects the data model and carries a high breaking risk."
+        },
+        {
+          "entry_id": "openai_python-009",
+          "change_type": "enhancement",
+          "breaking_risk": "none",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": true,
+          "rationale": "This entry introduces several \"Features,\" including \"add /v1/videos endpoint to batches create method\" and \"add defer_loading field to ToolFunction,\" which are enhancements. These changes also affect the data model by adding new fields and operators."
+        },
+        {
+          "entry_id": "openai_python-010",
+          "change_type": "enhancement",
+          "breaking_risk": "none",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": true,
+          "rationale": "This entry introduces a \"Feature\" for \"custom voices,\" which is an enhancement. This likely involves new parameters or data structures for voice configuration, thus affecting the data model."
+        },
+        {
+          "entry_id": "openai_python-011",
+          "change_type": "enhancement",
+          "breaking_risk": "none",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": true,
+          "rationale": "This entry focuses on \"Features\" with \"sora api improvements: character api, video extensions/edits, higher resolution exports,\" which are enhancements. These improvements likely introduce new data fields or structures for video and character APIs, affecting the data model."
+        },
+        {
+          "entry_id": "openai_python-012",
+          "change_type": "breaking",
+          "breaking_risk": "high",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": true,
+          "rationale": "This entry states \"The GA ComputerTool now uses the CompuerTool class. The 'computer_use_preview' tool is moved to ComputerUsePreview,\" which is a breaking change as it renames and moves existing tools, requiring users to update their code. This change affects the data model and carries a high breaking risk."
+        },
+        {
+          "entry_id": "openai_python-013",
+          "change_type": "breaking",
+          "breaking_risk": "high",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": true,
+          "rationale": "This entry explicitly states \"remove prompt_cache_key param from responses, phase field from message types\" under \"Features,\" which is a breaking change as it removes existing parameters from the API. This directly affects the data model and poses a high breaking risk."
+        },
+        {
+          "entry_id": "openai_python-014",
+          "change_type": "enhancement",
+          "breaking_risk": "none",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": true,
+          "rationale": "This entry introduces a \"Feature\" to \"add phase\" to the API, which is an enhancement. It also includes a \"Bug Fix\" to \"fix phase enum,\" indicating a change to the data model."
+        },
+        {
+          "entry_id": "openai_python-015",
+          "change_type": "enhancement",
+          "breaking_risk": "none",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": true,
+          "rationale": "This entry introduces a \"Feature\" to \"add gpt-realtime-1.5 and gpt-audio-1.5 model options to realtime calls,\" which is an enhancement. This change affects the data model by expanding the available model options."
+        },
+        {
+          "entry_id": "openai_python-016",
+          "change_type": "enhancement",
+          "breaking_risk": "none",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": false,
+          "rationale": "This entry introduces a \"Feature\" for \"websockets for responses api,\" which is an enhancement, providing new communication capabilities."
+        },
+        {
+          "entry_id": "openai_python-017",
+          "change_type": "enhancement",
+          "breaking_risk": "none",
+          "affects_auth": false,
+          "affects_billing": false,
+          "affects_data_model": true,
+          "rationale": "This entry introduces \"Features\" such as \"container network_policy and skills,\" which are enhancements. These new features likely involve new API parameters or data structures, thus affecting the data model."
+        }
+      ]
+    },
+    {
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "stage": "CHANGELOGS_CLASSIFIED",
+      "model": null,
+      "classifications": [],
+      "skipped_reason": "no logs found within last 90 days"
+    }
+  ]
+}

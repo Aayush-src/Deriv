@@ -1,0 +1,1 @@
+{"stage": "STAGE3_MIGRATION_GUIDES", "timestamp": "2026-05-13T14:20:14Z", "model": "gemini-2.5-flash", "ok": true, "duration_ms": 5261, "prompt_sha256": "9f4a684258056986a9da894abb86e6eb60408fc7b8f7241293c2aeca18c81888", "prompt_chars": 1811, "response_chars": 484, "affected_count": 1}
